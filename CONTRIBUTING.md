@@ -2,8 +2,6 @@
 
 Contributions are welcome! This repository maintains reusable architectural AI skills for Rhino 8/9, Grasshopper 1, visualization, fabrication, and project documentation.
 
-> **Privacy reminder:** Never include client data, proprietary project `.3dm` files, local credentials, or personal vault paths/secrets in a pull request. Project-specific overrides belong in your local workspace.
-
 ## Adding or updating a skill
 
 1. Fork or branch from `main` using a focused branch name (e.g., `feat/rhino-structural-grids` or `fix/fab-prep-tolerances`).
