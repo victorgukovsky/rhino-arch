@@ -1,0 +1,8 @@
+{
+  "name": "rhino-arch",
+  "displayName": "Rhino Arch",
+  "version": "1.0.0",
+  "description": "Architectural workflow skills for Rhino 9, Grasshopper 1, V-Ray, Blender NPR, Affinity diagrams, fabrication prep, and Obsidian design logs.",
+  "author": "Victor",
+  "logo": "assets/icon.png"
+}
