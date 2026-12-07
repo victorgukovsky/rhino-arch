@@ -8,7 +8,7 @@
 <br>
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
-![Release: v0.1-beta](https://img.shields.io/badge/release-v0.1--beta-D97706?style=flat-square)
+[![Release: v0.1-beta](https://img.shields.io/badge/release-v0.1--beta-D97706?style=flat-square)](https://github.com/victorgukovsky/rhino-arch/releases)
 ![Rhino 8 / 9](https://img.shields.io/badge/Rhino-8%20%2F%209-18181B?style=flat-square)
 ![Grasshopper 1](https://img.shields.io/badge/Grasshopper-1-18181B?style=flat-square)
 ![Skills: 9](https://img.shields.io/badge/skills-9-D61F1F?style=flat-square)
