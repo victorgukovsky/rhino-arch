@@ -47,8 +47,6 @@ Or install manually by cloning this repository and copying `skills/` into your a
 - **Cursor**: `~/.cursor/skills/` or `.cursor/skills/`
 - **Codex**: `~/.codex/skills/` or `.agents/skills/`
 
-> **Note:** Because this repository is private, ensure your Git client or GitHub CLI (`gh auth login`) is authenticated before cloning or installing via URL.
-
 ## Requirements
 
 The Rhino and Grasshopper skills are designed for **Rhino 8 or Rhino 9** (meter-based architectural models) and require the official **[Rhino MCP Platform](https://mcneel.github.io/RhinoAI/)** connected to your AI client so it can run Rhino/Grasshopper commands and inspect viewports.
