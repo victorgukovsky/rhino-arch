@@ -8,10 +8,10 @@
 <br>
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
-[![Release: v0.1-beta](https://img.shields.io/badge/release-v0.1--beta-D97706?style=flat-square)](https://github.com/victorgukovsky/rhino-arch/releases)
+[![Release: v0.2-beta](https://img.shields.io/badge/release-v0.2--beta-D97706?style=flat-square)](https://github.com/victorgukovsky/rhino-arch/releases)
 ![Rhino 8 / 9](https://img.shields.io/badge/Rhino-8%20%2F%209-18181B?style=flat-square)
 ![Grasshopper 1](https://img.shields.io/badge/Grasshopper-1-18181B?style=flat-square)
-![Skills: 9](https://img.shields.io/badge/skills-9-D61F1F?style=flat-square)
+![Skills: 10](https://img.shields.io/badge/skills-10-D61F1F?style=flat-square)
 ![Agent Skills](https://img.shields.io/badge/Agent_Skills-compatible-18181B?style=flat-square)
 
 <br>
@@ -62,7 +62,8 @@ The Rhino and Grasshopper skills are designed for **Rhino 8 or Rhino 9** (meter-
 | [`rhino-rss-architecture`](skills/rhino-rss-architecture/SKILL.md) | Route 2D/3D geometry, materials, references, annotations, and design options to the RSSA Layer Standard v1.0 (`AUX`, `2D`, `3D`). |
 | [`grasshopper-native-nodes`](skills/grasshopper-native-nodes/SKILL.md) | Build parametric Grasshopper 1 definitions using native visual components and installed plugins. |
 | [`rhino-site-cleanup`](skills/rhino-site-cleanup/SKILL.md) | Clean imported DWG/DXF, QGIS, Cadmapper, and OpenTopography site plans, relocate coordinates to `(0,0,0)`, and build 3D terrain. |
-| [`rhino-2d-layouts`](skills/rhino-2d-layouts/SKILL.md) | Automate dynamic plans, sections, and elevations with Clipping Sections/Drawings and scaled ISO Layouts (A3–A0). |
+| [`rhino-2d-layouts`](skills/rhino-2d-layouts/SKILL.md) | Automate dynamic plans, sections, elevations, and Layout architectural dimensioning (`ARCH-ISO-Layout`) with Clipping Sections/Drawings and scaled ISO Layouts (A3–A0). |
+| [`rhino-mep-installations`](skills/rhino-mep-installations/SKILL.md) | Design, validate, and route potable water, sanitary drainage, and electrical installations against local `.md`/`.pdf` regulatory codes under RSSA layers. |
 | [`rhino-diagram-generator`](skills/rhino-diagram-generator/SKILL.md) | Generate isometric, exploded axonometric, mass/void, and zoning diagrams with Make2D vector linework and aligned PNG underlays. |
 | [`rhino-scene-optimizer`](skills/rhino-scene-optimizer/SKILL.md) | Optimize heavy scenes via block instancing, mesh reduction, bad/duplicate object cleanup, and purging. |
 | [`rhino-render-prep`](skills/rhino-render-prep/SKILL.md) | Prepare NURBS models for native V-Ray rendering in Rhino and clean mesh export to Blender. |

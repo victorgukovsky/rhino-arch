@@ -8,10 +8,10 @@
 <br>
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
-[![Release: v0.1-beta](https://img.shields.io/badge/release-v0.1--beta-D97706?style=flat-square)](https://github.com/victorgukovsky/rhino-arch/releases)
+[![Release: v0.2-beta](https://img.shields.io/badge/release-v0.2--beta-D97706?style=flat-square)](https://github.com/victorgukovsky/rhino-arch/releases)
 ![Rhino 8 / 9](https://img.shields.io/badge/Rhino-8%20%2F%209-18181B?style=flat-square)
 ![Grasshopper 1](https://img.shields.io/badge/Grasshopper-1-18181B?style=flat-square)
-![Skills: 9](https://img.shields.io/badge/skills-9-D61F1F?style=flat-square)
+![Skills: 10](https://img.shields.io/badge/skills-10-D61F1F?style=flat-square)
 ![Agent Skills](https://img.shields.io/badge/Agent_Skills-compatible-18181B?style=flat-square)
 
 <br>
@@ -62,7 +62,8 @@ Las skills de Rhino y Grasshopper están diseñadas para **Rhino 8 o Rhino 9** (
 | [`rhino-rss-architecture`](skills/rhino-rss-architecture/SKILL.md) | Organiza geometría 2D/3D, materiales, referencias, anotaciones y opciones de diseño bajo el estándar de capas RSSA v1.0 (`AUX`, `2D`, `3D`). |
 | [`grasshopper-native-nodes`](skills/grasshopper-native-nodes/SKILL.md) | Construye definiciones paramétricas en Grasshopper 1 usando componentes visuales nativos y plugins instalados. |
 | [`rhino-site-cleanup`](skills/rhino-site-cleanup/SKILL.md) | Limpia planos de emplazamiento importados (DWG/DXF, QGIS, Cadmapper, OpenTopography), reubica coordenadas a `(0,0,0)` y genera terreno 3D. |
-| [`rhino-2d-layouts`](skills/rhino-2d-layouts/SKILL.md) | Automatiza plantas, secciones y alzados dinámicos con Clipping Sections/Drawings y láminas ISO escaladas (A3–A0). |
+| [`rhino-2d-layouts`](skills/rhino-2d-layouts/SKILL.md) | Automatiza plantas, secciones, alzados dinámicos y acotado arquitectónico en Layout (`ARCH-ISO-Layout`) con Clipping Sections/Drawings y láminas ISO escaladas (A3–A0). |
+| [`rhino-mep-installations`](skills/rhino-mep-installations/SKILL.md) | Diseña, valida y traza instalaciones de aguas blancas, aguas negras y electricidad según normativas locales `.md`/`.pdf` bajo el estándar de capas RSSA. |
 | [`rhino-diagram-generator`](skills/rhino-diagram-generator/SKILL.md) | Genera diagramas isométricos, axonométricos explotados, lleno/vacío y zonificación con vectores Make2D y bases PNG alineadas. |
 | [`rhino-scene-optimizer`](skills/rhino-scene-optimizer/SKILL.md) | Optimiza escenas pesadas mediante bloques instanciados, reducción de mallas, limpieza de objetos duplicados/dañados y purga. |
 | [`rhino-render-prep`](skills/rhino-render-prep/SKILL.md) | Prepara modelos NURBS para render nativo con V-Ray en Rhino y exportación limpia de mallas hacia Blender. |

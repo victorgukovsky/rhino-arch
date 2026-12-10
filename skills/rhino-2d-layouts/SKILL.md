@@ -1,6 +1,6 @@
 ---
 name: rhino-2d-layouts
-description: Automates dynamic architectural plans, sections, and elevations in Rhino 8/9 using Clipping Sections and Clipping Drawings, and configures scaled ISO Layouts (A3–A0 landscape) from meter-based 3D models. Use when generating 2D architectural drawings, updating sections/plans, or setting up deliverable sheets.
+description: Automates dynamic architectural plans, sections, elevations, and Layout architectural dimensioning in Rhino 8/9 using Clipping Sections and Clipping Drawings, and configures scaled ISO Layouts (A3–A0 landscape) from meter-based 3D models. Use when generating 2D architectural drawings, dimensioning plans/sections, updating drawings, or setting up deliverable sheets.
 ---
 
 # Rhino 2D Drawings & Layouts (Clipping Drawings)
@@ -32,3 +32,8 @@ Generate and update dynamic 2D architectural drawings from 3D models (modeled in
   - Set `Top` view for 2D `ClippingDrawings` details; keep Display Mode flexible (`Wireframe` for crisp vector 2D linework, or `Technical`/`Monochrome`/`Arctic` if shaded views are requested).
   - Lock each Detail (`Detail.IsProjectionLocked = True`) immediately after framing and scaling.
   - Enable `PrintDisplay` to preview RSSA lineweights and export sheets to **Vector PDF** (or Raster only if shaded/rendered Details require it).
+
+## 4. Architectural Dimensioning (Layout / Paper Space)
+- Place all dimensions on `AUX::ANNOTATION::ANNO-DIMS` (`#1C7ED6`, `0.13 mm`).
+- Always **lock the Detail** before dimensioning in Layout space so paper-space dimensions stay aligned with model geometry.
+- Before creating or auditing dimensions, read `references/dimensioning-standards.md` for the exact `AnnotationStyle` parameters (45° architectural tick, meters with 2 decimals, paper-space `mm` sizing) and 3-chain exterior/interior dimensioning rules.
