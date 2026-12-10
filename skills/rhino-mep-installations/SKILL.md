@@ -45,7 +45,7 @@ Never create new root layers. Use full `Root::Parent::Layer` paths (`::` nesting
 - **3D Piping & Conduits (`3D::MATERIAL`, `DEFAULT` print width)**:
   - Route 3D runs to `3D::MATERIAL::MATL-Metal` (`#797979`) or open Title-Case extension `3D::MATERIAL::MATL-PVC` (`#C8D6E5`). Use Rhino **Groups** to bundle multi-part MEP assemblies by system instead of creating extra layers.
 - **Symbols (`AUX::SYMBOLS`, `DEFAULT`)**:
-  - Insert reusable blocks (valves, cleanouts, panels, switches, outlets, luminaires) on `AUX::SYMBOLS::Symbols-MEP` (`#000000`), keeping block internals clean.
+  - Check `references/` or the active project for local `.3dm` (preferred, preserves meter units and RSSA layers) or `.dxf` block libraries first; insert matching reusable blocks (valves, cleanouts, panels, switches, outlets, luminaires) on `AUX::SYMBOLS::Symbols-MEP` (`#000000`), keeping block internals clean. If no block library is present, draw clean schematic symbols as fallback.
 - **Annotations (`AUX::ANNOTATION`, `#1C7ED6`, `0.13`)**:
   - Pipe diameters, slopes, circuit IDs, and load schedules → `AUX::ANNOTATION::ANNO-TEXT` and `AUX::ANNOTATION::ANNO-SYMB`.
 - **Construction Guides (`AUX::REFERENCES`, `NO PRINT`)**:

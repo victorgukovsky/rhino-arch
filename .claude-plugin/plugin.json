@@ -1,0 +1,23 @@
+{
+  "name": "rhino-arch",
+  "version": "0.3.0-beta",
+  "description": "Architectural workflow skills for Rhino 8/9, Grasshopper 1, V-Ray, Blender, Affinity diagrams, physical fabrication, MEP compliance, and Obsidian design logs.",
+  "author": {
+    "name": "Victor Gukovsky",
+    "url": "https://github.com/victorgukovsky"
+  },
+  "homepage": "https://github.com/victorgukovsky/rhino-arch",
+  "repository": "https://github.com/victorgukovsky/rhino-arch",
+  "license": "MIT",
+  "keywords": [
+    "rhino",
+    "rhino3d",
+    "grasshopper",
+    "architecture",
+    "mep",
+    "vray",
+    "blender",
+    "obsidian"
+  ],
+  "icon": "./assets/icon.png"
+}

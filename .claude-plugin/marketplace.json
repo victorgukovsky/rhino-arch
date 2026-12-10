@@ -1,0 +1,18 @@
+{
+  "name": "rhino-arch",
+  "owner": {
+    "name": "Victor Gukovsky",
+    "url": "https://github.com/victorgukovsky"
+  },
+  "metadata": {
+    "description": "Architectural workflow skills for Rhino 8/9, Grasshopper 1, V-Ray, Blender, Affinity, fabrication, MEP, and Obsidian.",
+    "version": "0.3.0-beta"
+  },
+  "plugins": [
+    {
+      "name": "rhino-arch",
+      "source": "./",
+      "description": "10 architectural AI skills for Rhino 8/9, Grasshopper 1, RSSA layers, 2D layouts, MEP compliance, rendering, fabrication, and Obsidian design logs."
+    }
+  ]
+}

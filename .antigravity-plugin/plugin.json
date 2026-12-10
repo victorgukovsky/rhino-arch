@@ -1,0 +1,31 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "rhino-arch",
+  "displayName": "Rhino Arch",
+  "version": "0.3.0-beta",
+  "description": "Architectural workflow skills for Rhino 8/9, Grasshopper 1, V-Ray, Blender, Affinity diagrams, physical fabrication, MEP compliance, and Obsidian design logs.",
+  "author": {
+    "name": "Victor Gukovsky",
+    "url": "https://github.com/victorgukovsky"
+  },
+  "homepage": "https://github.com/victorgukovsky/rhino-arch",
+  "repository": "https://github.com/victorgukovsky/rhino-arch",
+  "license": "MIT",
+  "keywords": [
+    "rhino",
+    "rhino3d",
+    "grasshopper",
+    "architecture",
+    "bim",
+    "mep",
+    "vray",
+    "blender",
+    "obsidian"
+  ],
+  "logo": "assets/icon.png",
+  "suggestedPrompts": [
+    "Organize this Rhino model into the RSSA layer hierarchy (AUX, 2D, 3D).",
+    "Create dynamic plans and sections with ClippingDrawings and an A1 ISO Layout at 1:100.",
+    "Validate and route potable water, sanitary drainage, and electrical circuits using our local MEP codes."
+  ]
+}

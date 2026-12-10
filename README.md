@@ -8,7 +8,7 @@
 <br>
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
-[![Release: v0.2-beta](https://img.shields.io/badge/release-v0.2--beta-D97706?style=flat-square)](https://github.com/victorgukovsky/rhino-arch/releases)
+[![Release: v0.3-beta](https://img.shields.io/badge/release-v0.3--beta-D97706?style=flat-square)](https://github.com/victorgukovsky/rhino-arch/releases)
 ![Rhino 8 / 9](https://img.shields.io/badge/Rhino-8%20%2F%209-18181B?style=flat-square)
 ![Grasshopper 1](https://img.shields.io/badge/Grasshopper-1-18181B?style=flat-square)
 ![Skills: 10](https://img.shields.io/badge/skills-10-D61F1F?style=flat-square)
@@ -22,38 +22,80 @@
 
 <br>
 
-Agent skills for architectural workflows in Rhino 8/9, Grasshopper 1, V-Ray, Blender, Affinity, physical fabrication, and Obsidian design logs.
+Agent skills for architectural workflows in Rhino 8/9, Grasshopper 1, V-Ray, Blender, Affinity, physical fabrication, MEP compliance, and Obsidian design logs.
 
 ## Install
 
 > **Prerequisite:** You need to install and connect the official **[Rhino MCP Platform](https://mcneel.github.io/RhinoAI/)** in **Rhino 8** or **Rhino 9** so your AI client can interact with Rhino and Grasshopper. See the setup guide for Rhino 8 and Rhino 9 at [mcneel.github.io/RhinoAI](https://mcneel.github.io/RhinoAI/).
 
-In **Antigravity**, run:
+### Antigravity
 
 ```bash
 agy plugin install https://github.com/victorgukovsky/rhino-arch
 ```
 
-In **Claude Code**, **Cursor**, **Codex**, or any [Agent Skills](https://agentskills.io)-compatible client, install with the `skills` CLI:
+### Claude Code
+
+In your terminal:
+
+```bash
+claude plugin marketplace add victorgukovsky/rhino-arch
+claude plugin install rhino-arch@rhino-arch
+```
+
+Or inside an active Claude Code session:
+
+```text
+/plugin marketplace add victorgukovsky/rhino-arch
+/plugin install rhino-arch@rhino-arch
+```
+
+### Codex
 
 ```bash
 npx skills add victorgukovsky/rhino-arch
 ```
 
-Or install manually by cloning this repository and copying `skills/` into your agent's skills directory:
+*(Or clone the repository and copy `skills/` into `~/.codex/skills/` or `.agents/skills/`.)*
 
-- **Antigravity**: `~/.gemini/config/plugins/rhino-arch/` (full repo) or `~/.gemini/antigravity/skills/`
-- **Claude Code**: `~/.claude/skills/` or `.claude/skills/`
-- **Cursor**: `~/.cursor/skills/` or `.cursor/skills/`
-- **Codex**: `~/.codex/skills/` or `.agents/skills/`
+### OpenCode
+
+```bash
+npx skills add victorgukovsky/rhino-arch
+```
+
+*(Or clone the repository and copy `skills/` into `~/.config/opencode/skills/` or `.opencode/skills/`.)*
+
+### Cursor
+
+```bash
+npx skills add victorgukovsky/rhino-arch
+```
+
+*(Or install as a Cursor plugin from this repository / copy `skills/` into `~/.cursor/skills/` or `.cursor/skills/`.)*
+
+### Gemini CLI
+
+```bash
+gemini extensions install https://github.com/victorgukovsky/rhino-arch
+```
 
 ## Requirements
 
 The Rhino and Grasshopper skills are designed for **Rhino 8 or Rhino 9** (meter-based architectural models) and require the official **[Rhino MCP Platform](https://mcneel.github.io/RhinoAI/)** connected to your AI client so it can run Rhino/Grasshopper commands and inspect viewports.
 
 - **Grasshopper**: `grasshopper-native-nodes` targets **Grasshopper 1** using native visual components and installed plugins (no Python/C# script blocks).
+- **MEP**: `rhino-mep-installations` reads local regulatory codes (`.md` or `.pdf`) and optional block libraries (`.3dm` or `.dxf`) from `references/` or your active project before sizing pipes, slopes, circuits, or breakers.
 - **2D / Diagrams / Fabrication / Rendering**: `rhino-2d-layouts`, `rhino-diagram-generator`, `rhino-fab-prep`, and `rhino-render-prep` prepare geometry and exports for ISO layouts, Affinity post-production, FDM 3D printing / laser cutting, V-Ray for Rhino, and Blender.
 - **Obsidian**: `obsidian-arch-log` writes Spanish architectural design logs and discarded option records (`OPT1`–`OPT5`) to a local Obsidian vault linked to `.3dm` project files.
+
+## Local References (`references/`)
+
+Some skills — especially [`rhino-mep-installations`](skills/rhino-mep-installations/SKILL.md) — rely on technical standards that vary by country or municipality, so **local codes are not bundled in the repository**. You can add your own files inside `skills/<skill>/references/` (or in `normativas/` / `docs/` inside your project):
+
+- **Regulatory code tables in `.md` *(recommended)*:** structured Markdown summaries extracted from your regulatory PDFs (for example: fixture/drainage unit tables, minimum pipe diameters and slopes, breaker ratings, AWG wire gauges, and conduit fill tables with chapter/table citations). This minimizes token usage and ensures exact traceability.
+- **Regulatory manuals in `.pdf`:** supported as a fallback; the agent extracts only the specific tables or articles needed without loading entire manuals into context.
+- **Symbol & block libraries in `.3dm` / `.dxf` *(optional)*:** you can place local MEP or architectural block libraries (valves, panels, luminaires, outlets, fixtures) so the agent inserts real blocks instead of drawing schematic fallback symbols. `.3dm` is preferred in Rhino because it preserves meter units, RSSA layers, colors, and print widths cleanly.
 
 ## Included skills
 
