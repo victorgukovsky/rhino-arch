@@ -99,18 +99,18 @@ Some skills — especially [`rhino-mep-installations`](skills/rhino-mep-installa
 
 ## Included skills
 
-| Skill | Description |
-| --- | --- |
-| [`rhino-rss-architecture`](skills/rhino-rss-architecture/SKILL.md) | Route 2D/3D geometry, materials, references, annotations, and design options to the RSSA Layer Standard v1.0 (`AUX`, `2D`, `3D`). |
-| [`grasshopper-native-nodes`](skills/grasshopper-native-nodes/SKILL.md) | Build parametric Grasshopper 1 definitions using native visual components and installed plugins. |
-| [`rhino-site-cleanup`](skills/rhino-site-cleanup/SKILL.md) | Clean imported DWG/DXF, QGIS, Cadmapper, and OpenTopography site plans, relocate coordinates to `(0,0,0)`, and build 3D terrain. |
-| [`rhino-2d-layouts`](skills/rhino-2d-layouts/SKILL.md) | Automate dynamic plans, sections, elevations, and Layout architectural dimensioning (`ARCH-ISO-Layout`) with Clipping Sections/Drawings and scaled ISO Layouts (A3–A0). |
-| [`rhino-mep-installations`](skills/rhino-mep-installations/SKILL.md) | Design, validate, and route potable water, sanitary drainage, and electrical installations against local `.md`/`.pdf` regulatory codes under RSSA layers. |
-| [`rhino-diagram-generator`](skills/rhino-diagram-generator/SKILL.md) | Generate isometric, exploded axonometric, mass/void, and zoning diagrams with Make2D vector linework and aligned PNG underlays. |
-| [`rhino-scene-optimizer`](skills/rhino-scene-optimizer/SKILL.md) | Optimize heavy scenes via block instancing, mesh reduction, bad/duplicate object cleanup, and purging. |
-| [`rhino-render-prep`](skills/rhino-render-prep/SKILL.md) | Prepare NURBS models for native V-Ray rendering in Rhino and clean mesh export to Blender. |
-| [`rhino-fab-prep`](skills/rhino-fab-prep/SKILL.md) | Validate watertight solids and scaled tolerances for FDM 3D printing and prepare color-coded 2D files for laser cutting. |
-| [`obsidian-arch-log`](skills/obsidian-arch-log/SKILL.md) | Standardize architectural design logs, discarded options (`OPT1`–`OPT5`), and review checklists in Obsidian. |
+| Skill | Description | References |
+| --- | --- | --- |
+| [`rhino-rss-architecture`](skills/rhino-rss-architecture/SKILL.md) | Route 2D/3D geometry, materials, references, annotations, and design options to the RSSA Layer Standard v1.0 (`AUX`, `2D`, `3D`). | — |
+| [`grasshopper-native-nodes`](skills/grasshopper-native-nodes/SKILL.md) | Build parametric Grasshopper 1 definitions using native visual components and installed plugins. | — |
+| [`rhino-site-cleanup`](skills/rhino-site-cleanup/SKILL.md) | Clean imported DWG/DXF, QGIS, Cadmapper, and OpenTopography site plans, relocate coordinates to `(0,0,0)`, and build 3D terrain. | — |
+| [`rhino-2d-layouts`](skills/rhino-2d-layouts/SKILL.md) | Automate dynamic plans, sections, elevations, and Layout architectural dimensioning (`ARCH-ISO-Layout`) with Clipping Sections/Drawings and scaled ISO Layouts (A3–A0). | [`references/`](skills/rhino-2d-layouts/references/) (`dimensioning-standards.md`) |
+| [`rhino-mep-installations`](skills/rhino-mep-installations/SKILL.md) | Design, validate, and route potable water, sanitary drainage, and electrical installations against local `.md`/`.pdf` regulatory codes under RSSA layers. | [`references/`](skills/rhino-mep-installations/references/) (local codes `.md`/`.pdf` + blocks `.3dm`/`.dxf`) |
+| [`rhino-diagram-generator`](skills/rhino-diagram-generator/SKILL.md) | Generate isometric, exploded axonometric, mass/void, and zoning diagrams with Make2D vector linework and aligned PNG underlays. | — |
+| [`rhino-scene-optimizer`](skills/rhino-scene-optimizer/SKILL.md) | Optimize heavy scenes via block instancing, mesh reduction, bad/duplicate object cleanup, and purging. | — |
+| [`rhino-render-prep`](skills/rhino-render-prep/SKILL.md) | Prepare NURBS models for native V-Ray rendering in Rhino and clean mesh export to Blender. | — |
+| [`rhino-fab-prep`](skills/rhino-fab-prep/SKILL.md) | Validate watertight solids and scaled tolerances for FDM 3D printing and prepare color-coded 2D files for laser cutting. | — |
+| [`obsidian-arch-log`](skills/obsidian-arch-log/SKILL.md) | Standardize architectural design logs, discarded options (`OPT1`–`OPT5`), and review checklists in Obsidian. | — |
 
 ## Scope
 

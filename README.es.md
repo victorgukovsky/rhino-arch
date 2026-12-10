@@ -99,18 +99,18 @@ Algunas skills —especialmente [`rhino-mep-installations`](skills/rhino-mep-ins
 
 ## Skills incluidas
 
-| Skill | Descripción |
-| --- | --- |
-| [`rhino-rss-architecture`](skills/rhino-rss-architecture/SKILL.md) | Organiza geometría 2D/3D, materiales, referencias, anotaciones y opciones de diseño bajo el estándar de capas RSSA v1.0 (`AUX`, `2D`, `3D`). |
-| [`grasshopper-native-nodes`](skills/grasshopper-native-nodes/SKILL.md) | Construye definiciones paramétricas en Grasshopper 1 usando componentes visuales nativos y plugins instalados. |
-| [`rhino-site-cleanup`](skills/rhino-site-cleanup/SKILL.md) | Limpia planos de emplazamiento importados (DWG/DXF, QGIS, Cadmapper, OpenTopography), reubica coordenadas a `(0,0,0)` y genera terreno 3D. |
-| [`rhino-2d-layouts`](skills/rhino-2d-layouts/SKILL.md) | Automatiza plantas, secciones, alzados dinámicos y acotado arquitectónico en Layout (`ARCH-ISO-Layout`) con Clipping Sections/Drawings y láminas ISO escaladas (A3–A0). |
-| [`rhino-mep-installations`](skills/rhino-mep-installations/SKILL.md) | Diseña, valida y traza instalaciones de aguas blancas, aguas negras y electricidad según normativas locales `.md`/`.pdf` bajo el estándar de capas RSSA. |
-| [`rhino-diagram-generator`](skills/rhino-diagram-generator/SKILL.md) | Genera diagramas isométricos, axonométricos explotados, lleno/vacío y zonificación con vectores Make2D y bases PNG alineadas. |
-| [`rhino-scene-optimizer`](skills/rhino-scene-optimizer/SKILL.md) | Optimiza escenas pesadas mediante bloques instanciados, reducción de mallas, limpieza de objetos duplicados/dañados y purga. |
-| [`rhino-render-prep`](skills/rhino-render-prep/SKILL.md) | Prepara modelos NURBS para render nativo con V-Ray en Rhino y exportación limpia de mallas hacia Blender. |
-| [`rhino-fab-prep`](skills/rhino-fab-prep/SKILL.md) | Valida sólidos cerrados y tolerancias escaladas para impresión 3D FDM y prepara archivos 2D codificados por color para corte láser. |
-| [`obsidian-arch-log`](skills/obsidian-arch-log/SKILL.md) | Estandariza bitácoras de diseño arquitectónico, opciones descartadas (`OPT1`–`OPT5`) y listas de revisión en Obsidian. |
+| Skill | Descripción | Referencias |
+| --- | --- | --- |
+| [`rhino-rss-architecture`](skills/rhino-rss-architecture/SKILL.md) | Organiza geometría 2D/3D, materiales, referencias, anotaciones y opciones de diseño bajo el estándar de capas RSSA v1.0 (`AUX`, `2D`, `3D`). | — |
+| [`grasshopper-native-nodes`](skills/grasshopper-native-nodes/SKILL.md) | Construye definiciones paramétricas en Grasshopper 1 usando componentes visuales nativos y plugins instalados. | — |
+| [`rhino-site-cleanup`](skills/rhino-site-cleanup/SKILL.md) | Limpia planos de emplazamiento importados (DWG/DXF, QGIS, Cadmapper, OpenTopography), reubica coordenadas a `(0,0,0)` y genera terreno 3D. | — |
+| [`rhino-2d-layouts`](skills/rhino-2d-layouts/SKILL.md) | Automatiza plantas, secciones, alzados dinámicos y acotado arquitectónico en Layout (`ARCH-ISO-Layout`) con Clipping Sections/Drawings y láminas ISO escaladas (A3–A0). | [`references/`](skills/rhino-2d-layouts/references/) (`dimensioning-standards.md`) |
+| [`rhino-mep-installations`](skills/rhino-mep-installations/SKILL.md) | Diseña, valida y traza instalaciones de aguas blancas, aguas negras y electricidad según normativas locales `.md`/`.pdf` bajo el estándar de capas RSSA. | [`references/`](skills/rhino-mep-installations/references/) (normativas locales `.md`/`.pdf` + bloques `.3dm`/`.dxf`) |
+| [`rhino-diagram-generator`](skills/rhino-diagram-generator/SKILL.md) | Genera diagramas isométricos, axonométricos explotados, lleno/vacío y zonificación con vectores Make2D y bases PNG alineadas. | — |
+| [`rhino-scene-optimizer`](skills/rhino-scene-optimizer/SKILL.md) | Optimiza escenas pesadas mediante bloques instanciados, reducción de mallas, limpieza de objetos duplicados/dañados y purga. | — |
+| [`rhino-render-prep`](skills/rhino-render-prep/SKILL.md) | Prepara modelos NURBS para render nativo con V-Ray en Rhino y exportación limpia de mallas hacia Blender. | — |
+| [`rhino-fab-prep`](skills/rhino-fab-prep/SKILL.md) | Valida sólidos cerrados y tolerancias escaladas para impresión 3D FDM y prepara archivos 2D codificados por color para corte láser. | — |
+| [`obsidian-arch-log`](skills/obsidian-arch-log/SKILL.md) | Estandariza bitácoras de diseño arquitectónico, opciones descartadas (`OPT1`–`OPT5`) y listas de revisión en Obsidian. | — |
 
 ## Alcance
 
